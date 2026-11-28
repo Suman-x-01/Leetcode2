@@ -32,6 +32,6 @@ public class LC_199 {
             al.add(root.val);
         }
         helper(root.right,level+1,al);
-        helper(root.left,level+1,al);
+        helper(root.left ,level+1,al);
     }
     }
